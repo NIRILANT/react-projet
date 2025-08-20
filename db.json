@@ -1,0 +1,125 @@
+{
+  "utilisateurs": [
+    {
+      "nomUtilisateur": "narivo2",
+      "mail": "lainarivo@gmail.com",
+      "motDePasse": "qsdfgh",
+      "motDePasseConfirmation": "qsdfgh",
+      "id": 1
+    },
+    {
+      "nomUtilisateur": "narivo2",
+      "mail": "lainari@gmail.com",
+      "motDePasse": "qsdfgh",
+      "motDePasseConfirmation": "qsdfgh",
+      "id": 2
+    },
+    {
+      "nomUtilisateur": "narivo3",
+      "mail": "nari@gmail.com",
+      "motDePasse": "qsdfgh",
+      "motDePasseConfirmation": "qsdfgh",
+      "id": 3
+    },
+    {
+      "nomUtilisateur": "narivo2",
+      "mail": "lain@yahho.fr",
+      "motDePasse": "narivo",
+      "motDePasseConfirmation": "narivo",
+      "id": 4
+    },
+    {
+      "nomUtilisateur": "Ravonary",
+      "mail": "ravo@gamail.com",
+      "motDePasse": "123456",
+      "motDePasseConfirmation": "123456",
+      "id": 5
+    },
+    {
+      "nomUtilisateur": "ravonarivo",
+      "mail": "ravo@gmail.com",
+      "motDePasse": "azerty",
+      "motDePasseConfirmation": "azerty",
+      "id": 6
+    },
+    {
+      "nomUtilisateur": "Hanania",
+      "mail": "hanania@gmail.com",
+      "motDePasse": "123456",
+      "motDePasseConfirmation": "123456",
+      "id": 7
+    },
+    {
+      "nomUtilisateur": "vanilla",
+      "mail": "vanilla@gmail.com",
+      "motDePasse": "123456",
+      "motDePasseConfirmation": "123456",
+      "id": 8
+    }
+  ],
+  "publication": [
+    {
+      "publication": "Bonjour à tous, comment ça va?",
+      "url": "https://img.freepik.com/photos-gratuite/sphere-humide-beaute-abstraite-eau-reflechissante-generee-par-ia_188544-19616.jpg?size=626&ext=jpg&ga=GA1.1.2045713336.1724072933&semt=ais_hybrid",
+      "idUtilisateur": 5,
+      "datePublication": "2024-09-05T12:10:45.820Z",
+      "likePublication": 0,
+      "auteur": "Ravonary",
+      "id": 1
+    },
+    {
+      "publication": "Coucou je suis bien.okok",
+      "url": "https://media.gettyimages.com/id/1359662582/photo/group-of-happy-college-student-stock-photo.jpg?s=612x612&w=gi&k=20&c=J-xMDmX3zw3n5kQzAl9DbYKwTi0zAJAbF6-Mm_KAiig=",
+      "idUtilisateur": 5,
+      "datePublication": "2024-09-05T12:37:05.288Z",
+      "likePublication": 0,
+      "auteur": "Ravonary",
+      "id": 2
+    },
+    {
+      "publication": "j'etais bien. mais je suis en retard.",
+      "url": "https://img.freepik.com/photos-gratuite/erable-automne-vibrant-laisse-beaute-nature-presentee-generee-par-ia_188544-15039.jpg?t=st=1725539898~exp=1725543498~hmac=80b03c86be3347635bd16d32620777f3e875be1ae231ae7b1b3fefd84dd0cf3f&w=1060",
+      "idUtilisateur": 5,
+      "datePublication": "2024-09-05T12:47:54.595Z",
+      "likePublication": 0,
+      "auteur": "Ravonary",
+      "id": 3
+    },
+    {
+      "publication": "salama daholo ve o? mba manandrana kely",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWRzKWf1hDL4PeoUTCNMwtRA7yoiHMzLnqr7oN3fnU4RbbSd2jQ1uZp8ub8PFObJJoFYA&usqp=CAU",
+      "idUtilisateur": 6,
+      "datePublication": "2024-09-05T13:53:40.602Z",
+      "likePublication": 0,
+      "auteur": "ravonarivo",
+      "id": 4
+    },
+    {
+      "publication": "cmment ça va?vici une fleur...",
+      "url": "data:image/jpeg;base64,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",
+      "idUtilisateur": 6,
+      "datePublication": "2024-09-06T11:10:30.479Z",
+      "likePublication": 0,
+      "auteur": "ravonarivo",
+      "id": 5
+    },
+    {
+      "publication": "jesui bien aujourdhui et ous.on est bien",
+      "url": "https://img.freepik.com/photos-gratuite/beaute-abstraite-automne-dans-motif-veines-feuilles-multicolores-genere-par-ia_188544-9871.jpg?size=626&ext=jpg&ga=GA1.2.2045713336.1724072933&semt=ais_hybrid",
+      "idUtilisateur": 6,
+      "datePublication": "2024-09-06T13:44:23.086Z",
+      "likePublication": 0,
+      "auteur": "ravonarivo",
+      "id": 7
+    },
+    {
+      "publication": "je m'appelle Narivo. j'habitte à Tana",
+      "url": "pas d'image",
+      "idUtilisateur": 8,
+      "datePublication": "2025-07-19T12:01:39.120Z",
+      "likePublication": 0,
+      "auteur": "vanilla",
+      "id": 8
+    }
+  ]
+}
